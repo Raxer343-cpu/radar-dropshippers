@@ -1,19 +1,7 @@
 {
  "dominio": "c6ac4e.myshopify.com",
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "productos": [
-  {
-   "id": 15440090399039,
-   "titulo": "🎬 Proyector HY300 HD: películas y series en pantalla grande",
-   "handle": "🎬-proyector-hy300-hd-peliculas-y-series-en-pantalla-grande",
-   "precio": 129900.0,
-   "disponible": true,
-   "creado": "2026-10-15",
-   "publicado": "2026-10-15",
-   "actualizado": "2026-11-28",
-   "tipo": "Tecnologia",
-   "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_proyector_valdiado_al_100.png"
-  },
   {
    "id": 10475536351551,
    "titulo": "😍 COMBO PARLANTE JBL + RIÑONERA ANTIRROBO + SMARTWATCH  OBSEQUIO.😍",
@@ -22,9 +10,9 @@
    "disponible": true,
    "creado": "2026-06-23",
    "publicado": "2026-06-23",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "tipo": "General",
-   "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_COMBO_JBL_ACTUALIZADO.png"
+   "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_PAGINA_ACTUALIZADA_RINONERA_PARLANTE_RELOJ_2.0.png"
   },
   {
    "id": 10309922652479,
@@ -34,7 +22,7 @@
    "disponible": true,
    "creado": "2026-04-03",
    "publicado": "2026-04-03",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_PAGINA_PROYECTOR_LOGO_NEGRO.png"
   },
@@ -46,7 +34,7 @@
    "disponible": true,
    "creado": "2025-12-01",
    "publicado": "2025-12-01",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/PAGINA_COMBO_M58_SOWI1111.png"
   },
@@ -58,7 +46,7 @@
    "disponible": true,
    "creado": "2025-05-17",
    "publicado": "2025-05-17",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/PORTADAS_PAGINA_COMBO_X8_UNIQUE.png"
   },
@@ -70,7 +58,7 @@
    "disponible": true,
    "creado": "2024-10-25",
    "publicado": "2024-10-25",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "tipo": "General",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/17_PAGINA_PARLANTE_RINONERA_RELOJ.png"
   }
