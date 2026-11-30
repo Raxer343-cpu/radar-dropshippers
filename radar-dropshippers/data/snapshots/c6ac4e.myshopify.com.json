@@ -1,7 +1,19 @@
 {
  "dominio": "c6ac4e.myshopify.com",
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "productos": [
+  {
+   "id": 15597925794111,
+   "titulo": "🔒 Combo de Riñonera resistente al agua + Parlante portátil JBL  🔊",
+   "handle": "🔒-combo-de-rinonera-resistente-al-agua-parlante-portatil-jbl-charge-5-🔊",
+   "precio": 79900.0,
+   "disponible": true,
+   "creado": "2026-11-29",
+   "publicado": "2026-11-29",
+   "actualizado": "2026-11-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/2_SOWI_1_RINONERA_PARLANTE_DUOOOO.png"
+  },
   {
    "id": 10475536351551,
    "titulo": "😍 COMBO PARLANTE JBL + RIÑONERA ANTIRROBO + SMARTWATCH  OBSEQUIO.😍",
@@ -10,7 +22,7 @@
    "disponible": true,
    "creado": "2026-06-23",
    "publicado": "2026-06-23",
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-11-30",
    "tipo": "General",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_PAGINA_ACTUALIZADA_RINONERA_PARLANTE_RELOJ_2.0.png"
   },
@@ -22,7 +34,7 @@
    "disponible": true,
    "creado": "2026-04-03",
    "publicado": "2026-04-03",
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-11-30",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/1_PAGINA_PROYECTOR_LOGO_NEGRO.png"
   },
@@ -34,7 +46,7 @@
    "disponible": true,
    "creado": "2025-12-01",
    "publicado": "2025-12-01",
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-11-30",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/PAGINA_COMBO_M58_SOWI1111.png"
   },
@@ -46,7 +58,7 @@
    "disponible": true,
    "creado": "2025-05-17",
    "publicado": "2025-05-17",
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-11-30",
    "tipo": "Tecnologia",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/PORTADAS_PAGINA_COMBO_X8_UNIQUE.png"
   },
@@ -58,7 +70,7 @@
    "disponible": true,
    "creado": "2024-10-25",
    "publicado": "2024-10-25",
-   "actualizado": "2026-11-29",
+   "actualizado": "2026-11-30",
    "tipo": "General",
    "imagen": "https://cdn.shopify.com/s/files/1/0839/9110/1759/files/17_PAGINA_PARLANTE_RINONERA_RELOJ.png"
   }
