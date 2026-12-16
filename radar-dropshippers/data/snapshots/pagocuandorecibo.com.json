@@ -1,6 +1,6 @@
 {
  "dominio": "pagocuandorecibo.com",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "productos": [
   {
    "id": 15690517020960,
@@ -349,18 +349,6 @@
    "actualizado": "2026-12-15",
    "tipo": "Herramientas",
    "imagen": "https://cdn.shopify.com/s/files/1/0798/4077/2384/files/webp_Pulidora_Inalambrica_Brushless_4_Velocidades_Amarilla_WEB.webp"
-  },
-  {
-   "id": 10582867738912,
-   "titulo": "Kit Taladro 1/2\" Brushless PCR - Rojo",
-   "handle": "kit-taladro-1-2-brushless-pcr-rojo",
-   "precio": 189900.0,
-   "disponible": true,
-   "creado": "2026-09-07",
-   "publicado": "2026-09-07",
-   "actualizado": "2026-12-15",
-   "tipo": "Herramientas",
-   "imagen": "https://cdn.shopify.com/s/files/1/0798/4077/2384/files/webp_Kit_Taladro_1_2__Brushless_PCR_-_Rojo_WEB.webp"
   },
   {
    "id": 10532315201824,

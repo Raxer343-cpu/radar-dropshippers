@@ -1,7 +1,19 @@
 {
  "dominio": "lamejorrcompra.store",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "productos": [
+  {
+   "id": 10496360775896,
+   "titulo": "Rieles De Cama Para Adultos Mayor",
+   "handle": "rieles-de-cama-para-adultos-mayor",
+   "precio": 100000.0,
+   "disponible": false,
+   "creado": "2026-12-15",
+   "publicado": "2026-12-15",
+   "actualizado": "2026-12-15",
+   "tipo": "Salud",
+   "imagen": ""
+  },
   {
    "id": 10491246248152,
    "titulo": "Radios con Cámara para Niños (Par x2): Hablan y se Ven como en un Celular, pero sin Internet",
@@ -40,10 +52,10 @@
   },
   {
    "id": 10485978988760,
-   "titulo": "Cobija trenzada ovejera 1.40",
+   "titulo": "Cobija Premium Piel de Conejo King Ovejera – Lujo y suavidad en cada descanso",
    "handle": "cobija-trenzada-ovejera-1-40",
-   "precio": 45000.0,
-   "disponible": false,
+   "precio": 117900.0,
+   "disponible": true,
    "creado": "2026-12-12",
    "publicado": "2026-12-12",
    "actualizado": "2026-12-15",
@@ -635,7 +647,7 @@
    "creado": "2026-10-03",
    "publicado": "2026-10-03",
    "actualizado": "2026-12-15",
-   "tipo": "Hogar",
+   "tipo": "Bebé",
    "imagen": "https://cdn.shopify.com/s/files/1/0777/3218/4280/files/CopiadeCopiadeIMAGENPRINCIPALPRODUCTO_36_8805fad3-3dff-4a9a-a570-7cec00cf7279.jpg"
   },
   {
