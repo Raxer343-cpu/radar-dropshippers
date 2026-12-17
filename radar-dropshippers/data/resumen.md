@@ -1,32 +1,28 @@
-# Radar de tiendas · 2026-12-16
+# Radar de tiendas · 2026-12-17
 
 | Tienda | Nombre | Estado | Productos | Cambios hoy |
 |---|---|---|---|---|
 | c6ac4e.myshopify.com | Sowi | ok | 6 | 0 |
 | allpremiumstores.com | All Premium Store | ok | 244 | 0 |
-| luxxojoyeria.com | LUXXO JOYAS | ok | 299 | 1 |
+| luxxojoyeria.com | LUXXO JOYAS | ok | 299 | 0 |
 | clepa.shop | Fajas Nanix | ok | 8 | 0 |
-| calzadofersa.online | Calzado FERSA | ok | 15 | 0 |
-| pagocuandorecibo.com | Pago cuando recibo | ok | 62 | 7 |
-| serenivida.co | SereniVida Co | ok | 19 | 0 |
+| calzadofersa.online | Calzado FERSA | ok | 16 | 3 |
+| pagocuandorecibo.com | Pago cuando recibo | ok | 62 | 0 |
+| serenivida.co | SereniVida Co | ok | 15 | 4 |
 | rstoretienda.com | Rstore Tienda | ok | 9 | 0 |
 | toolhousecol.com | ToolHouse | ok | 29 | 0 |
-| lamejorrcompra.store | Bravela | ok | 298 | 4 |
+| lamejorrcompra.store | Bravela | ok | 299 | 1 |
 | e-shopcolombia.co | E-Shop | ok | 82 | 0 |
 
 ## Cambios de hoy
 
 | Tienda | Tipo | Producto | Antes | Ahora |
 |---|---|---|---|---|
-| luxxojoyeria.com | retirado | Cadena VC Trébol Verde Mujer - Ref106 | 112425.0 |  |
-| pagocuandorecibo.com | nuevo | Kit Taladro Brushless 35 Posiciones de Torque – Amarillo |  | 189900.0 |
-| pagocuandorecibo.com | nuevo | Set de Herramientas Manuales 46 Piezas |  | 159900.0 |
-| pagocuandorecibo.com | nuevo | Juego de 12 Llaves Mixtas PCR |  | 120000.0 |
-| pagocuandorecibo.com | nuevo | Combo 4 Herramientas Brushless - Protool Amarillo |  | 700000.0 |
-| pagocuandorecibo.com | nuevo | Combo 4 Herramientas Brushless - Protool Rojo |  | 700000.0 |
-| pagocuandorecibo.com | nuevo | Combo Pistola de Impacto y Pulidora Brushless |  | 310000.0 |
-| pagocuandorecibo.com | retirado | Juego de 17 Llaves Mixtas Cromadas | 154900.0 |  |
-| lamejorrcompra.store | precio | FirmAssist™: Agarradera de Apoyo para Cama – Levántate firme | 100000.0 | 137900.0 |
-| lamejorrcompra.store | reactivado | FirmAssist™: Agarradera de Apoyo para Cama – Levántate firme |  | 137900.0 |
-| lamejorrcompra.store | precio | Radios con Cámara para Niños (Par x2): Hablan y se Ven como  | 54899.0 | 119900.0 |
-| lamejorrcompra.store | reactivado | Radios con Cámara para Niños (Par x2): Hablan y se Ven como  |  | 119900.0 |
+| calzadofersa.online | nuevo | 215 Negro x Miel |  | 109000.0 |
+| calzadofersa.online | nuevo | 208 Azul Miel |  | 109000.0 |
+| calzadofersa.online | retirado | 200 Cafe | 109000.0 |  |
+| serenivida.co | retirado | Descalzox – Comodidad real para pies sin dolor | 129999.0 |  |
+| serenivida.co | retirado | Plantillas ComfyFeet Para Juanetes - Disfruta de días sin do | 59999.0 |  |
+| serenivida.co | retirado | Plantillas ComfyFeet Kids - Cuida el mañana de sus pequeños  | 59999.0 |  |
+| serenivida.co | retirado | Medias de Neurocompresión –  Obtén Alivio Instantáneo De Pie | 69999.0 |  |
+| lamejorrcompra.store | nuevo | Organizador de Cama con Bolsillos: Todo a la mano sin ocupar |  | 65900.0 |
