@@ -1,7 +1,91 @@
 {
  "dominio": "rstoretienda.com",
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "productos": [
+  {
+   "id": 15686310264922,
+   "titulo": "CLOSET ORGANIZADOR 3 ZONAS",
+   "handle": "closet-organizador-3-zonas",
+   "precio": 84900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_01805825-c7ad-4a51-873c-8b82c6a8dfa9.png"
+  },
+  {
+   "id": 15686307741786,
+   "titulo": "PARCHE GIMNASIA PASIVA 3 EN 1",
+   "handle": "parche-gimnasia-pasiva-3-en-1",
+   "precio": 65900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_79f66f16-716b-4dd1-a7cc-815b18dfc902.png"
+  },
+  {
+   "id": 15686305284186,
+   "titulo": "CONSOLA SUPER NINTENDO MINI 620 JUEGOS",
+   "handle": "consola-super-nintendo-mini-620-juegos",
+   "precio": 76900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_32753e32-c483-4194-b27b-fde0c4fcc293.png"
+  },
+  {
+   "id": 15686302793818,
+   "titulo": "MINI AFEITADORA ELECTRICA PROFESIONAL HWT8",
+   "handle": "mini-afeitadora-electrica-profesional-hwt8",
+   "precio": 57900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_a4979cce-c9d9-4a8e-b04f-d7c885a33c2e.png"
+  },
+  {
+   "id": 15686300958810,
+   "titulo": "MINI MAQUINA DE DONAS 3 PUESTOS",
+   "handle": "mini-maquina-de-donas-3-puestos",
+   "precio": 67900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_7f032ad8-2661-4c2e-a25d-38a427a0140e.png"
+  },
+  {
+   "id": 15686298533978,
+   "titulo": "SMARTWATCH BAND M7",
+   "handle": "smartwatch-band-m7",
+   "precio": 58900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_2f0706e4-08f6-46fc-8d63-8569751f683a.png"
+  },
+  {
+   "id": 15686294765658,
+   "titulo": "WAFLERA DE FIGURAS ANIMALES",
+   "handle": "waflera-de-figuras-animales",
+   "precio": 90900.0,
+   "disponible": true,
+   "creado": "2026-12-29",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-30",
+   "tipo": "",
+   "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_e264d01f-9b81-4b47-bb16-7db9de661002.png"
+  },
   {
    "id": 15685653954650,
    "titulo": "AFEITADORA MAQUINA BARBERA VGR V-331",
@@ -10,7 +94,7 @@
    "disponible": true,
    "creado": "2026-12-29",
    "publicado": "2026-12-29",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/01_general_1x1_a3be6d20-558e-409a-b768-5507c91396b7.png"
   },
@@ -22,7 +106,7 @@
    "disponible": true,
    "creado": "2026-04-27",
    "publicado": "2026-04-27",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/taladro_01_1x1_mod.png"
   },
@@ -34,7 +118,7 @@
    "disponible": true,
    "creado": "2026-04-19",
    "publicado": "2026-04-19",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/colorestemporal_1x1m.png"
   },
@@ -46,7 +130,7 @@
    "disponible": true,
    "creado": "2026-04-09",
    "publicado": "2026-04-09",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/1_discos_1x1m.png"
   },
@@ -58,7 +142,7 @@
    "disponible": true,
    "creado": "2026-04-06",
    "publicado": "2026-04-06",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/1_Hidro_aspiradora_1x1_910774ed-231f-408a-8409-47594894f669.png"
   },
@@ -70,7 +154,7 @@
    "disponible": true,
    "creado": "2026-02-21",
    "publicado": "2026-02-21",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/MiniPulidora_1x1_0b36c165-a4a9-4a55-abcc-dc6c81c335da.jpg"
   },
@@ -82,7 +166,7 @@
    "disponible": true,
    "creado": "2025-12-04",
    "publicado": "2025-12-04",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/KITDEFUERZA1x1.jpg"
   },
@@ -94,7 +178,7 @@
    "disponible": true,
    "creado": "2025-11-28",
    "publicado": "2025-11-28",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/CORTADORA1X1_1_-min.jpg"
   },
@@ -106,7 +190,7 @@
    "disponible": true,
    "creado": "2025-11-23",
    "publicado": "2025-11-23",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/CEPILLOALISADOR1X1-min.jpg"
   },
@@ -118,7 +202,7 @@
    "disponible": true,
    "creado": "2025-09-02",
    "publicado": "2025-09-02",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "tipo": "",
    "imagen": "https://cdn.shopify.com/s/files/1/0679/0447/1130/files/IMAGEN1X1.jpg"
   }
